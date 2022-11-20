@@ -8,17 +8,18 @@
         `kana`  varchar(64) NOT NULL,
         `type`  varchar(2)  NOT NULL,
         `birth` varchar(4)  DEFAULT NULL,
-        `cv`    varchar(64) DEFAULT NULL,
+        `cv` varchar(64)    DEFAULT NULL,
         PRIMARY KEY (`id`),
         UNIQUE KEY `id_UNIQUE` (`id`),
-        KEY `idx_idols_name` (`name`),
-        KEY `idx_idols_kana` (`kana`)
+        KEY `idx_idols_name`   (`name`,`type`),
+        KEY `idx_idols_kana`   (`kana`,`type`),
+        KEY `idx_idols_type`   (`type`)
     ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
 ### musics
 
     CREATE TABLE `musics` (
-        `id`      int NOT     NULL,
+        `id`      int         NOT NULL,
         `name`    varchar(64) NOT NULL,
         `kana`    varchar(64) NOT NULL,
         `lyrics`  varchar(64) DEFAULT NULL,
@@ -27,6 +28,7 @@
         `inst`    tinyint     NOT NULL,
         PRIMARY KEY (`id`),
         UNIQUE KEY `id_UNIQUE` (`id`),
-        KEY `idx_musics_name` (`name`),
-        KEY `idx_musics_kana` (`kana`)
+        KEY `idx_musics_name`  (`name`,`cover`),
+        KEY `idx_musics_kana`  (`kana`,`cover`),
+        KEY `idx_musics_cover` (`cover`)
     ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
