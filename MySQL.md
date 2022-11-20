@@ -11,8 +11,8 @@
         `cv`    varchar(64) DEFAULT NULL,
         PRIMARY KEY (`id`),
         UNIQUE KEY `id_UNIQUE` (`id`),
-        KEY `idx_idols_kana` (`kana`),
-        KEY `idx_idols_name` (`name`)
+        KEY `idx_idols_name` (`name`),
+        KEY `idx_idols_kana` (`kana`)
     ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
 ### musics
