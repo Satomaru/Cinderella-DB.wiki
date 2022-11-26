@@ -27,8 +27,10 @@
         `cover`   tinyint     NOT NULL,
         `inst`    tinyint     NOT NULL,
         PRIMARY KEY (`id`),
-        UNIQUE KEY `id_UNIQUE` (`id`),
-        KEY `idx_musics_name`  (`name`,`cover`),
-        KEY `idx_musics_kana`  (`kana`,`cover`),
-        KEY `idx_musics_cover` (`cover`)
+        UNIQUE KEY `id_UNIQUE`   (`id`),
+        KEY `idx_musics_cover`   (`cover`),
+        KEY `idx_musics_name`    (`name`,`cover`),
+        KEY `idx_musics_kana`    (`kana`,`cover`),
+        KEY `idx_musics_lyrics`  (`lyrics`,`cover`),
+        KEY `idx_musics_compose` (`compose`,`cover`)
     ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
