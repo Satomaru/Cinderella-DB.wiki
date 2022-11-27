@@ -27,7 +27,7 @@
         `inst`    tinyint     NOT NULL,
         PRIMARY KEY (`id`),
         UNIQUE KEY  `id_UNIQUE` (`id`),
-        KEY         `idx_musics_kana` (`kana`),
+        KEY         `idx_musics_kana`  (`kana`),
         KEY         `idx_musics_cover` (`cover`)
     ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
