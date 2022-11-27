@@ -31,7 +31,7 @@
 
 ### discs
 
-    CREATE TABLE `discs` (
+    CREATE TABLE `cinderella`.`discs` (
         `id`    int         NOT NULL,
         `name`  varchar(64) NOT NULL,
         `kana`  varchar(64) NOT NULL,
