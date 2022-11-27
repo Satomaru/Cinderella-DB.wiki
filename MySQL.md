@@ -16,7 +16,7 @@
 
 ### musics
 
-    CREATE TABLE `musics` (
+    CREATE TABLE `cinderella`.`musics` (
         `id`      int         NOT NULL,
         `name`    varchar(64) NOT NULL,
         `kana`    varchar(64) NOT NULL,
