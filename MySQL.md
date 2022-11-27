@@ -2,7 +2,7 @@
 
 ### idols
 
-    CREATE TABLE `idols` (
+    CREATE TABLE `cinderella`.`idols` (
         `id`    int         NOT NULL,
         `name`  varchar(64) NOT NULL,
         `kana`  varchar(64) NOT NULL,
