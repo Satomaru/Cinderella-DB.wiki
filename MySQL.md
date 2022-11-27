@@ -10,10 +10,8 @@
         `birth` varchar(4)  DEFAULT NULL,
         `cv` varchar(64)    DEFAULT NULL,
         PRIMARY KEY (`id`),
-        UNIQUE KEY `id_UNIQUE` (`id`),
-        KEY `idx_idols_name`   (`name`),
-        KEY `idx_idols_kana`   (`kana`),
-        KEY `idx_idols_type`   (`type`)
+        UNIQUE KEY  `id_UNIQUE` (`id`),
+        KEY         `idx_idols_type` (`type`)
     ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
 ### musics
@@ -27,10 +25,20 @@
         `cover`   tinyint     NOT NULL,
         `inst`    tinyint     NOT NULL,
         PRIMARY KEY (`id`),
-        UNIQUE KEY `id_UNIQUE`   (`id`),
-        KEY `idx_musics_name`    (`name`),
-        KEY `idx_musics_kana`    (`kana`),
-        KEY `idx_musics_lyrics`  (`lyrics`),
-        KEY `idx_musics_compose` (`compose`),
-        KEY `idx_musics_cover`   (`cover`)
+        UNIQUE KEY  `id_UNIQUE` (`id`),
+        KEY         `idx_musics_cover` (`cover`)
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+### discs
+
+    CREATE TABLE `discs` (
+        `id`    int         NOT NULL,
+        `name`  varchar(64) NOT NULL,
+        `kana`  varchar(64) NOT NULL,
+        `label` varchar(32) DEFAULT NULL,
+        `code`  varchar(16) DEFAULT NULL,
+        `site`  varchar(64) DEFAULT NULL,
+        PRIMARY KEY (`id`),
+        UNIQUE KEY  `id_UNIQUE` (`id`),
+        KEY         `idx_discs_code` (`code`),
     ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
