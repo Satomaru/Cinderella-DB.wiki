@@ -58,3 +58,13 @@
         KEY         `idx_tracks_disc`  (`disc`, `track`),
         KEY         `idx_tracks_music` (`music`, `disc`, `track`)
     ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+### track_idols
+
+    CREATE TABLE `cinderella`.`track_idols` (
+        `track_id` int NOT NULL,
+        `idol_id`  int NOT NULL,
+        UNIQUE KEY `track_idol_UNIQUE`     (`track_id`,`idol_id`),
+        KEY        `idx_track_idols_track` (`track_id`),
+        KEY        `idx_track_idols_idol`  (`idol_id`)
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
