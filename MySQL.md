@@ -64,7 +64,8 @@
     CREATE TABLE `cinderella`.`track_idols` (
         `track_id` int NOT NULL,
         `idol_id`  int NOT NULL,
-        UNIQUE KEY `track_idol_UNIQUE`     (`track_id`,`idol_id`),
-        KEY        `idx_track_idols_track` (`track_id`),
-        KEY        `idx_track_idols_idol`  (`idol_id`)
+        PRIMARY KEY (`track_id`,`idol_id`),
+        KEY        `fk_idol_idx` (`idol_id`),
+        CONSTRAINT `fk_idol`  FOREIGN KEY (`idol_id`)  REFERENCES `idols` (`id`),
+        CONSTRAINT `fk_track` FOREIGN KEY (`track_id`) REFERENCES `tracks` (`id`)
     ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
