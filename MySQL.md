@@ -50,7 +50,6 @@
     CREATE TABLE `cinderella`.`tracks` (
         `id`    int         NOT NULL,
         `name`  varchar(64) NOT NULL,
-        `kana`  varchar(64) NOT NULL,
         `disc`  int         NOT NULL,
         `track` int         NOT NULL,
         `music` int         NOT NULL,
