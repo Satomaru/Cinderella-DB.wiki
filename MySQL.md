@@ -3,12 +3,12 @@
 ### idols
 
     CREATE TABLE `cinderella`.`idols` (
-        `id`    int         NOT NULL,
-        `name`  varchar(64) NOT NULL,
-        `kana`  varchar(64) NOT NULL,
-        `type`  varchar(2)  NOT NULL,
-        `birth` varchar(4)  DEFAULT NULL,
-        `cv` varchar(64)    DEFAULT NULL,
+        `id`        int         NOT NULL,
+        `name`      varchar(64) NOT NULL,
+        `kana`      varchar(64) NOT NULL,
+        `type`      varchar(2)  NOT NULL,
+        `birth`     varchar(4)  DEFAULT NULL,
+        `cv`        varchar(64) DEFAULT NULL,
         PRIMARY KEY (`id`),
         UNIQUE KEY  `id_UNIQUE` (`id`),
         KEY         `idx_idols_kana` (`kana`),
@@ -18,13 +18,13 @@
 ### musics
 
     CREATE TABLE `cinderella`.`musics` (
-        `id`      int         NOT NULL,
-        `name`    varchar(64) NOT NULL,
-        `kana`    varchar(64) NOT NULL,
-        `lyrics`  varchar(64) DEFAULT NULL,
-        `compose` varchar(64) DEFAULT NULL,
-        `cover`   tinyint     NOT NULL,
-        `inst`    tinyint     NOT NULL,
+        `id`        int         NOT NULL,
+        `name`      varchar(64) NOT NULL,
+        `kana`      varchar(64) NOT NULL,
+        `lyrics`    varchar(64) DEFAULT NULL,
+        `compose`   varchar(64) DEFAULT NULL,
+        `cover`     tinyint     NOT NULL,
+        `inst`      tinyint     NOT NULL,
         PRIMARY KEY (`id`),
         UNIQUE KEY  `id_UNIQUE` (`id`),
         KEY         `idx_musics_kana`  (`kana`),
@@ -34,12 +34,12 @@
 ### discs
 
     CREATE TABLE `cinderella`.`discs` (
-        `id`    int         NOT NULL,
-        `name`  varchar(64) NOT NULL,
-        `kana`  varchar(64) NOT NULL,
-        `label` varchar(32) DEFAULT NULL,
-        `code`  varchar(16) DEFAULT NULL,
-        `site`  varchar(64) DEFAULT NULL,
+        `id`        int         NOT NULL,
+        `name`      varchar(64) NOT NULL,
+        `kana`      varchar(64) NOT NULL,
+        `label`     varchar(32) DEFAULT NULL,
+        `code`      varchar(16) DEFAULT NULL,
+        `site`      varchar(64) DEFAULT NULL,
         PRIMARY KEY (`id`),
         UNIQUE KEY  `id_UNIQUE` (`id`),
         KEY         `idx_discs_name` (`name`)
@@ -62,10 +62,10 @@
 ### track_idols
 
     CREATE TABLE `cinderella`.`track_idols` (
-        `track_id` int NOT NULL,
-        `idol_id`  int NOT NULL,
+        `track_id`  int NOT NULL,
+        `idol_id`   int NOT NULL,
         PRIMARY KEY (`track_id`,`idol_id`),
-        KEY        `fk_idol_idx` (`idol_id`),
-        CONSTRAINT `fk_idol`  FOREIGN KEY (`idol_id`)  REFERENCES `idols` (`id`),
-        CONSTRAINT `fk_track` FOREIGN KEY (`track_id`) REFERENCES `tracks` (`id`)
+        KEY         `fk_idol_idx` (`idol_id`),
+        CONSTRAINT  `fk_idol`  FOREIGN KEY (`idol_id`)  REFERENCES `idols` (`id`),
+        CONSTRAINT  `fk_track` FOREIGN KEY (`track_id`) REFERENCES `tracks` (`id`)
     ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
