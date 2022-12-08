@@ -47,16 +47,16 @@
 
 ### tracks
 
-    CREATE TABLE `cinderella`.`tracks` (
-        `id`    int         NOT NULL,
-        `name`  varchar(64) NOT NULL,
-        `disc`  int         NOT NULL,
-        `track` int         NOT NULL,
-        `music` int         NOT NULL,
-        PRIMARY KEY (`id`),
-        UNIQUE KEY  `id_UNIQUE` (`id`),
-        KEY         `idx_tracks_disc`  (`disc`, `track`),
-        KEY         `idx_tracks_music` (`music`, `disc`, `track`)
+    CREATE TABLE `tracks` (
+       `id`        int         NOT NULL,
+       `name`      varchar(64) NOT NULL,
+       `disc_id`   int         NOT NULL,
+       `track`     int         NOT NULL,
+       `music_id`  int         NOT NULL,
+       PRIMARY KEY (`id`),
+       UNIQUE KEY  `id_UNIQUE` (`id`),
+       KEY         `idx_tracks_disc`  (`disc_id`,`track`),
+       KEY         `idx_tracks_music` (`music_id`,`disc_id`,`track`)
     ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
 ### track_idols
