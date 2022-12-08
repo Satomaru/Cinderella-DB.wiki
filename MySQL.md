@@ -56,7 +56,9 @@
        PRIMARY KEY (`id`),
        UNIQUE KEY  `id_UNIQUE` (`id`),
        KEY         `idx_tracks_disc`  (`disc_id`,`track`),
-       KEY         `idx_tracks_music` (`music_id`,`disc_id`,`track`)
+       KEY         `idx_tracks_music` (`music_id`,`disc_id`,`track`),
+       CONSTRAINT  `fk_disc`  FOREIGN KEY (`disc_id`)  REFERENCES `discs` (`id`),
+       CONSTRAINT  `fk_music` FOREIGN KEY (`music_id`) REFERENCES `musics` (`id`)
     ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
 ### track_idols
