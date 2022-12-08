@@ -47,7 +47,7 @@
 
 ### tracks
 
-    CREATE TABLE `tracks` (
+    CREATE TABLE `cinderella`.`tracks` (
        `id`        int         NOT NULL,
        `name`      varchar(64) NOT NULL,
        `disc_id`   int         NOT NULL,
