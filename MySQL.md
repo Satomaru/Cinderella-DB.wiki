@@ -6,7 +6,7 @@
         `id`        int         NOT NULL,
         `name`      varchar(64) NOT NULL,
         `kana`      varchar(64) NOT NULL,
-        `type`      varchar(2)  DEFAULT NULL,
+        `type`      varchar(2)  NOT NULL,
         `birth`     varchar(4)  DEFAULT NULL,
         `cv`        varchar(64) DEFAULT NULL,
         PRIMARY KEY (`id`),
