@@ -34,12 +34,12 @@
 ### discs
 
     CREATE TABLE `cinderella`.`discs` (
-        `id`        int         NOT NULL,
-        `name`      varchar(64) NOT NULL,
-        `kana`      varchar(64) NOT NULL,
-        `label`     varchar(32) DEFAULT NULL,
-        `code`      varchar(16) DEFAULT NULL,
-        `site`      varchar(64) DEFAULT NULL,
+        `id`        int          NOT NULL,
+        `name`      varchar(256) NOT NULL,
+        `kana`      varchar(64)  NOT NULL,
+        `label`     varchar(32)  DEFAULT NULL,
+        `code`      varchar(16)  DEFAULT NULL,
+        `site`      varchar(64)  DEFAULT NULL,
         PRIMARY KEY (`id`),
         UNIQUE KEY  `id_UNIQUE`      (`id`),
         KEY         `idx_discs_name` (`name`)
@@ -48,11 +48,11 @@
 ### tracks
 
     CREATE TABLE `cinderella`.`tracks` (
-       `id`        int         NOT NULL,
-       `name`      varchar(64) NOT NULL,
-       `disc_id`   int         NOT NULL,
-       `track`     int         NOT NULL,
-       `music_id`  int         NOT NULL,
+       `id`        int          NOT NULL,
+       `name`      varchar(238) NOT NULL,
+       `disc_id`   int          NOT NULL,
+       `track`     int          NOT NULL,
+       `music_id`  int          NOT NULL,
        PRIMARY KEY (`id`),
        UNIQUE KEY  `id_UNIQUE`        (`id`),
        KEY         `idx_tracks_disc`  (`disc_id`,`track`),
