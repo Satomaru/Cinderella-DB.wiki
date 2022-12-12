@@ -36,7 +36,7 @@
     CREATE TABLE `cinderella`.`discs` (
         `id`        int          NOT NULL,
         `name`      varchar(256) NOT NULL,
-        `kana`      varchar(256)  NOT NULL,
+        `kana`      varchar(256) NOT NULL,
         `label`     varchar(32)  DEFAULT NULL,
         `code`      varchar(16)  DEFAULT NULL,
         `site`      varchar(64)  DEFAULT NULL,
