@@ -49,7 +49,7 @@
 
     CREATE TABLE `cinderella`.`tracks` (
        `id`        int          NOT NULL,
-       `name`      varchar(238) NOT NULL,
+       `name`      varchar(128) NOT NULL,
        `disc_id`   int          NOT NULL,
        `track`     int          NOT NULL,
        `music_id`  int          NOT NULL,
